@@ -1,0 +1,24 @@
+# Camera Calibration Parameters (Estimated for HVGA 480x320)
+Camera.type: "PinHole"
+
+# X-axis scaled by 0.75
+Camera.fx: 571.665
+Camera.cx: 252.645
+
+# Y-axis scaled by 0.666
+Camera.fy: 507.420
+Camera.cy: 158.646
+
+# Distortion Coefficients (Unchanged)
+Camera.k1: -0.116675
+Camera.k2: 1.020146
+Camera.p1: 0.009849
+Camera.p2: 0.000799
+Camera.k3: -2.676300
+
+# Other required params
+Camera.width: 480
+Camera.height: 320
+Camera.fps: 15.0
+Camera.RGB: 1
+ #C:/Users/karim/Desktop/proj walaa/esp_32_cam_calibration_settings.yaml
